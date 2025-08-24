@@ -326,4 +326,4 @@ This software is for educational and personal use only. Trading involves substan
 
 ---
 
-**Made by Manik Lakhanpal 🔥** 
+**Made by Kshitij Banerjee 🔥** 
